@@ -1,5 +1,5 @@
 {
- "calculado": "2026-11-26T18:24-05:00",
+ "calculado": "2026-12-01T00:08-05:00",
  "1_anillos_rp100": {
   "recalculado": {
    "colegios": {
@@ -47,10 +47,10 @@
     "personas_suma_departamentos": 57
    },
    "vivo": {
-    "edificaciones_total": 14,
-    "edificaciones_suma_departamentos": 14,
+    "edificaciones_total": 13,
+    "edificaciones_suma_departamentos": 13,
     "edificaciones_sin_distrito": 0,
-    "personas_total": 26,
+    "personas_total": 25,
     "personas_suma_departamentos": 26
    },
    "rp10": {
@@ -174,47 +174,47 @@
    "fraccion_bruta_en_poligonos_distritales": 0.185
   },
   "vivo": {
-   "km2_mancha": 137.6,
-   "edificaciones": 14,
-   "personas": 26,
+   "km2_mancha": 110.4,
+   "edificaciones": 13,
+   "personas": 25,
    "qa": {
-    "km2_deteccion_bruta_caja": 979.5,
+    "km2_deteccion_bruta_caja": 790.3,
     "km2_agua_permanente_tierra": 102.5,
-    "km2_tras_mascara_tierra_y_limpieza": 137.6,
+    "km2_tras_mascara_tierra_y_limpieza": 110.4,
     "fraccion_retenida": 0.14,
     "umbral_db": -17.0,
     "caida_db": 3.0,
     "compuesto_evento": "minimo",
     "referencia": [
      "2026-08-01",
-     "2026-11-01"
+     "2026-11-06"
     ],
     "referencia_solapa_evento": false
    },
-   "imagenes": 15,
+   "imagenes": 11,
    "primera_y_ultima_imagen": [
-    "2026-11-02",
+    "2026-11-08",
     "2026-11-24"
    ],
    "top5_distritos_por_km2": [
     {
-     "Sechura": 112.01
+     "Sechura": 85.44
     },
     {
-     "La Brea": 12.34
+     "La Brea": 12.24
     },
     {
-     "Vichayal": 9.15
+     "Vichayal": 9.11
     },
     {
-     "Tumbes": 0.86
+     "Tumbes": 0.81
     },
     {
-     "Zarumilla": 0.62
+     "Zarumilla": 0.55
     }
    ],
-   "fraccion_en_sechura": 0.814,
-   "fraccion_bruta_en_poligonos_distritales": 0.144
+   "fraccion_en_sechura": 0.774,
+   "fraccion_bruta_en_poligonos_distritales": 0.143
   }
  },
  "5_poblacion": {
