@@ -1,0 +1,104 @@
+{
+ "perfil": "diario",
+ "inicio": "2026-12-05T16:21-05:00",
+ "fin": "2026-12-05T16:40-05:00",
+ "pasos": [
+  {
+   "paso": "descargar_mar.py",
+   "codigo": 0,
+   "ok": true,
+   "parcial": false,
+   "segundos": 1084.8,
+   "salida_final": [
+    "  ncdcOisst21NrtAgg_LonPM180 -> HTTPSConnectionPool(host='coastwatch.pfeg.noaa.gov', port=443): Max retries exceeded with url: /erddap/griddap/ncdcOisst21NrtAgg_LonPM180.csv?anom%5B(2026-11-29):1:(2026-12-03)%5D%5B(0.0)%5D%5B(-19.0):2:(1.0)%5D%5B(-86.0):2:(-70.0)%5D (Caused by NewConnectionError(\"HTTPSConnection(host='coastwatch.pfeg.noaa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")), reintento 2",
+    "  ncdcOisst21NrtAgg_LonPM180 -> HTTPSConnectionPool(host='coastwatch.pfeg.noaa.gov', port=443): Max retries exceeded with url: /erddap/griddap/ncdcOisst21NrtAgg_LonPM180.csv?anom%5B(2026-11-29):1:(2026-12-03)%5D%5B(0.0)%5D%5B(-19.0):2:(1.0)%5D%5B(-86.0):2:(-70.0)%5D (Caused by NewConnectionError(\"HTTPSConnection(host='coastwatch.pfeg.noaa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")), reintento 3",
+    "  upwell.pfeg. ncdcOisst21NrtAgg_LonPM180 -> HTTP 404: 'Error {\\n    code=404;\\n    message=\"Not Found: Currently unknown datasetID=ncdcOisst21NrtAgg_LonPM180\";\\n}\\n'",
+    "  ncdcOisst21Agg_LonPM180 -> HTTPSConnectionPool(host='coastwatch.pfeg.noaa.gov', port=443): Max retries exceeded with url: /erddap/griddap/ncdcOisst21Agg_LonPM180.csv?anom%5B(2026-11-29):1:(2026-12-03)%5D%5B(0.0)%5D%5B(-19.0):2:(1.0)%5D%5B(-86.0):2:(-70.0)%5D (Caused by NewConnectionError(\"HTTPSConnection(host='coastwatch.pfeg.noaa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")), reintento 1",
+    "  ncdcOisst21Agg_LonPM180 -> HTTPSConnectionPool(host='coastwatch.pfeg.noaa.gov', port=443): Max retries exceeded with url: /erddap/griddap/ncdcOisst21Agg_LonPM180.csv?anom%5B(2026-11-29):1:(2026-12-03)%5D%5B(0.0)%5D%5B(-19.0):2:(1.0)%5D%5B(-86.0):2:(-70.0)%5D (Caused by NewConnectionError(\"HTTPSConnection(host='coastwatch.pfeg.noaa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")), reintento 2",
+    "  ncdcOisst21Agg_LonPM180 -> HTTPSConnectionPool(host='coastwatch.pfeg.noaa.gov', port=443): Max retries exceeded with url: /erddap/griddap/ncdcOisst21Agg_LonPM180.csv?anom%5B(2026-11-29):1:(2026-12-03)%5D%5B(0.0)%5D%5B(-19.0):2:(1.0)%5D%5B(-86.0):2:(-70.0)%5D (Caused by NewConnectionError(\"HTTPSConnection(host='coastwatch.pfeg.noaa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")), reintento 3",
+    "  upwell.pfeg. ncdcOisst21Agg_LonPM180 -> HTTP 404: 'Error {\\n    code=404;\\n    message=\"Not Found: Currently unknown datasetID=ncdcOisst21Agg_LonPM180\";\\n}\\n'",
+    "Histórico: 50 días guardados."
+   ],
+   "error_final": []
+  },
+  {
+   "paso": "descargar_indicadores.py",
+   "codigo": 0,
+   "ok": true,
+   "parcial": false,
+   "segundos": 66.2,
+   "salida_final": [
+    "noaa_semanal: 2361 filas",
+    "  icen: 921 filas",
+    "  bcrp_sectores: 3810 filas",
+    "  coes_diario: 20 filas",
+    "  coes_mensual: 143 filas"
+   ],
+   "error_final": []
+  },
+  {
+   "paso": "descargar_zonas.py",
+   "codigo": 0,
+   "ok": true,
+   "parcial": false,
+   "segundos": 3.7,
+   "salida_final": [
+    "Lluvia: 952 filas",
+    "Caudal: 672 filas",
+    "  normal de caudal para 24 de 24 ríos",
+    "  normal de lluvia con 30 de 30 años"
+   ],
+   "error_final": []
+  },
+  {
+   "paso": "construir.py",
+   "codigo": 0,
+   "ok": true,
+   "parcial": false,
+   "segundos": 1.2,
+   "salida_final": [
+    "Histórico del mar: 50 días",
+    "  indices.json: 28 KB",
+    "  economia.json: 13 KB",
+    "  regiones.json: 17 KB",
+    "  mar.json: 134 KB",
+    "  picos.json: 26 KB",
+    "  resumen.json: 0 KB",
+    "  zonas.json: 46 KB"
+   ],
+   "error_final": []
+  },
+  {
+   "paso": "noticias.py",
+   "codigo": 0,
+   "ok": true,
+   "parcial": false,
+   "segundos": 2.1,
+   "salida_final": [
+    "RSS: 200 titulares",
+    "45 eventos (13 verificados); radar: {'detectado': 9, 'no detectado': 11, 'fuera de alcance': 13, 'sin pasada': 2, 'sin radar': 10}"
+   ],
+   "error_final": []
+  },
+  {
+   "paso": "metadatos.py",
+   "codigo": 0,
+   "ok": true,
+   "parcial": false,
+   "segundos": 0.3,
+   "salida_final": [
+    "  rezagado       mar                último dato 2026-11-28",
+    "  vigente        nino12             último dato 2026-11-25",
+    "  rezagado       icen               último dato 2026-09",
+    "  estimado       lluvia             último dato 2026-12-04",
+    "  estimado       caudal             último dato 2026-12-04",
+    "  estimado       indice_provincial  último dato 2026-12-04",
+    "  vigente        vulnerabilidad     último dato 2019-12-31",
+    "Resumen: {'vigente': 8, 'rezagado': 2, 'no disponible': 0, 'estimado': 6}"
+   ],
+   "error_final": []
+  }
+ ],
+ "ok": true,
+ "fallidos": []
+}
