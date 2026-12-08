@@ -1,5 +1,5 @@
 {
- "calculado": "2026-12-04T03:50-05:00",
+ "calculado": "2026-12-07T22:56-05:00",
  "1_anillos_rp100": {
   "recalculado": {
    "colegios": {
@@ -47,11 +47,11 @@
     "personas_suma_departamentos": 57
    },
    "vivo": {
-    "edificaciones_total": 12,
-    "edificaciones_suma_departamentos": 12,
+    "edificaciones_total": 21,
+    "edificaciones_suma_departamentos": 21,
     "edificaciones_sin_distrito": 0,
-    "personas_total": 19,
-    "personas_suma_departamentos": 20
+    "personas_total": 41,
+    "personas_suma_departamentos": 41
    },
    "rp10": {
     "edificaciones_total": 108156,
@@ -174,47 +174,47 @@
    "fraccion_bruta_en_poligonos_distritales": 0.185
   },
   "vivo": {
-   "km2_mancha": 108.6,
-   "edificaciones": 12,
-   "personas": 19,
+   "km2_mancha": 450.5,
+   "edificaciones": 21,
+   "personas": 41,
    "qa": {
-    "km2_deteccion_bruta_caja": 938.9,
+    "km2_deteccion_bruta_caja": 1722.5,
     "km2_agua_permanente_tierra": 102.5,
-    "km2_tras_mascara_tierra_y_limpieza": 108.6,
-    "fraccion_retenida": 0.116,
+    "km2_tras_mascara_tierra_y_limpieza": 450.5,
+    "fraccion_retenida": 0.262,
     "umbral_db": -17.0,
     "caida_db": 3.0,
     "compuesto_evento": "minimo",
     "referencia": [
      "2026-08-01",
-     "2026-11-09"
+     "2026-11-12"
     ],
     "referencia_solapa_evento": false
    },
    "imagenes": 9,
    "primera_y_ultima_imagen": [
-    "2026-11-11",
-    "2026-11-24"
+    "2026-11-14",
+    "2026-12-06"
    ],
    "top5_distritos_por_km2": [
     {
-     "Sechura": 84.14
+     "Sechura": 400.55
     },
     {
-     "La Brea": 12.19
+     "La Brea": 27.91
     },
     {
-     "Vichayal": 9.19
+     "Vichayal": 12.22
     },
     {
-     "Tumbes": 0.73
+     "Colan": 4.69
     },
     {
-     "Castilla": 0.45
+     "Cristo Nos Valga": 1.18
     }
    ],
-   "fraccion_en_sechura": 0.775,
-   "fraccion_bruta_en_poligonos_distritales": 0.118
+   "fraccion_en_sechura": 0.889,
+   "fraccion_bruta_en_poligonos_distritales": 0.264
   }
  },
  "5_poblacion": {
