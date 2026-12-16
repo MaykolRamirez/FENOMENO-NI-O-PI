@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-16T01:48-05:00",
+ "generado": "2026-12-16T16:52-05:00",
  "hoy": "2026-12-16",
  "resumen_estado": {
-  "vigente": 8,
-  "rezagado": 2,
+  "vigente": 9,
+  "rezagado": 1,
   "no disponible": 0,
   "estimado": 6
  },
@@ -326,7 +326,7 @@
    "version": "v2.1 NRT",
    "naturaleza": "observado (satélite + boyas, interpolado)",
    "periodo": null,
-   "dato_mas_reciente": "2026-12-11",
+   "dato_mas_reciente": "2026-12-15",
    "tolerancia_dias": 3,
    "frecuencia": "diaria (rezago ~1-2 días)",
    "metodo": "Interpolación óptima (OI) de satélite AVHRR, boyas y barcos.",
@@ -334,7 +334,7 @@
     "Una anomalía cálida del mar no determina por sí sola una inundación local.",
     "Las magnitudes ENFEN (débil…extraordinario) se definen para el ICEN trimestral, no para la anomalía diaria: en el tablero son referencia."
    ],
-   "estado": "rezagado",
+   "estado": "vigente",
    "archivo": "mar.json"
   },
   {
