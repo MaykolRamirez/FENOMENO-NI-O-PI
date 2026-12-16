@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10 01:20",
+ "generado": "2026-12-16 18:09",
  "zonas": [
   {
    "id": "bajo_piura",
@@ -100,10 +100,10 @@
     {
      "periodo": "hoy",
      "etiqueta": "Lo más reciente (últimos 45 días)",
-     "fecha": "2026-10-29",
-     "nubes_en_zona_pct": 9.6,
-     "agua_pct": 0.0,
-     "escena": "S2A_MSIL2A_20261029T153631_R068_T17MNS_20261029T214205"
+     "fecha": "2026-11-08",
+     "nubes_en_zona_pct": 14.8,
+     "agua_pct": 0.1,
+     "escena": "S2A_MSIL2A_20261108T153951_R068_T17MNS_20261108T214351"
     }
    ]
   },
