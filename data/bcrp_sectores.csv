@@ -380,6 +380,7 @@ fecha,codigo,serie,valor
 2026-07,PN01728AM,Producción nacional (PBI),3.658
 2026-08,PN01728AM,Producción nacional (PBI),3.317
 2026-09,PN01728AM,Producción nacional (PBI),2.429
+2026-10,PN01728AM,Producción nacional (PBI),1.583
 1995-01,PN01713AM,Agropecuario,11.593
 1995-02,PN01713AM,Agropecuario,9.193
 1995-03,PN01713AM,Agropecuario,7.403
@@ -761,6 +762,7 @@ fecha,codigo,serie,valor
 2026-07,PN01713AM,Agropecuario,0.111
 2026-08,PN01713AM,Agropecuario,4.946
 2026-09,PN01713AM,Agropecuario,-5.438
+2026-10,PN01713AM,Agropecuario,-9.662
 1995-01,PN01716AM,Pesca,74.693
 1995-02,PN01716AM,Pesca,62.352
 1995-03,PN01716AM,Pesca,-53.842
@@ -1142,6 +1144,7 @@ fecha,codigo,serie,valor
 2026-07,PN01716AM,Pesca,-27.439
 2026-08,PN01716AM,Pesca,-17.328
 2026-09,PN01716AM,Pesca,2.84
+2026-10,PN01716AM,Pesca,-28.713
 1995-01,PN01717AM,Minería e Hidrocarburos,2.861
 1995-02,PN01717AM,Minería e Hidrocarburos,3.217
 1995-03,PN01717AM,Minería e Hidrocarburos,4.941
@@ -1523,6 +1526,7 @@ fecha,codigo,serie,valor
 2026-07,PN01717AM,Minería e Hidrocarburos,0.391
 2026-08,PN01717AM,Minería e Hidrocarburos,-5.485
 2026-09,PN01717AM,Minería e Hidrocarburos,-6.323
+2026-10,PN01717AM,Minería e Hidrocarburos,-7.662
 1995-01,PN01720AM,Manufactura,28.08
 1995-02,PN01720AM,Manufactura,24.387
 1995-03,PN01720AM,Manufactura,-3.534
@@ -1904,6 +1908,7 @@ fecha,codigo,serie,valor
 2026-07,PN01720AM,Manufactura,-2.074
 2026-08,PN01720AM,Manufactura,3.895
 2026-09,PN01720AM,Manufactura,0.716
+2026-10,PN01720AM,Manufactura,-2.746
 1995-01,PN01723AM,Electricidad y Agua,8.536
 1995-02,PN01723AM,Electricidad y Agua,2.182
 1995-03,PN01723AM,Electricidad y Agua,3.425
@@ -2285,6 +2290,7 @@ fecha,codigo,serie,valor
 2026-07,PN01723AM,Electricidad y Agua,7.296
 2026-08,PN01723AM,Electricidad y Agua,6.632
 2026-09,PN01723AM,Electricidad y Agua,7.22
+2026-10,PN01723AM,Electricidad y Agua,6.772
 1995-01,PN01724AM,Construcción,42.919
 1995-02,PN01724AM,Construcción,45.007
 1995-03,PN01724AM,Construcción,29.552
@@ -2666,6 +2672,7 @@ fecha,codigo,serie,valor
 2026-07,PN01724AM,Construcción,9.885
 2026-08,PN01724AM,Construcción,10.351
 2026-09,PN01724AM,Construcción,8.84
+2026-10,PN01724AM,Construcción,8.99
 1995-01,PN01725AM,Comercio,20.943
 1995-02,PN01725AM,Comercio,18.379
 1995-03,PN01725AM,Comercio,17.336
@@ -3047,6 +3054,7 @@ fecha,codigo,serie,valor
 2026-07,PN01725AM,Comercio,6.788
 2026-08,PN01725AM,Comercio,6.893
 2026-09,PN01725AM,Comercio,6.292
+2026-10,PN01725AM,Comercio,4.645
 1995-01,PN01726AM,Otros Servicios,2.952
 1995-02,PN01726AM,Otros Servicios,2.123
 1995-03,PN01726AM,Otros Servicios,0.739
@@ -3428,6 +3436,7 @@ fecha,codigo,serie,valor
 2026-07,PN01726AM,Otros Servicios,3.786
 2026-08,PN01726AM,Otros Servicios,3.288
 2026-09,PN01726AM,Otros Servicios,3.274
+2026-10,PN01726AM,Otros Servicios,3.695
 1995-01,PN01727AM,Derechos de Importación y Otros Impuestos,12.003
 1995-02,PN01727AM,Derechos de Importación y Otros Impuestos,15.258
 1995-03,PN01727AM,Derechos de Importación y Otros Impuestos,15.119
@@ -3809,3 +3818,4 @@ fecha,codigo,serie,valor
 2026-07,PN01727AM,Derechos de Importación y Otros Impuestos,9.674
 2026-08,PN01727AM,Derechos de Importación y Otros Impuestos,4.354
 2026-09,PN01727AM,Derechos de Importación y Otros Impuestos,6.881
+2026-10,PN01727AM,Derechos de Importación y Otros Impuestos,7.883
